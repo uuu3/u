@@ -9,8 +9,8 @@
 <a id="user-content-1" href="#1">
 <div align="center">
 <a target="_blank" href="https://github.com/1992513/djy/blob/master/gb/nsc413.md#1"><img src="https://raw.githubusercontent.com/1992513/www/master/t/www.jpg"></a><br>
-<p><details><summary>本平台短网址:&nbsp;&nbsp;<a href="https://tinyurl.com/fffkk">tinyurl.com/fffkk</a>&nbsp;&nbsp;持续收看请<a href="#8">下载翻墙软件</a>&nbsp;&nbsp;.... :arrow_double_down: </summary></p>
-<img src="https://quickchart.io/qr?text=https://github.com/1992513/www/blob/master/README.md?x%231&size=256" title="分享本平台"></img><br>
+<p><details><summary>本平台短网址:&nbsp;&nbsp;<a href="https://tinyurl.com/jjjzz">tinyurl.com/jjjzz</a>&nbsp;&nbsp;持续收看请<a href="#8">下载翻墙软件</a>&nbsp;&nbsp;.... :arrow_double_down: </summary></p>
+<img src="https://quickchart.io/qr?text=https://github.com/1992513/www/blob/master/README.md?j%231&size=256" title="分享本平台"></img><br>
 本平台二维码
 </details>
 
@@ -24,11 +24,11 @@
 <p><a href="https://github.com/1992513/ntdtv/blob/master/gb/2026/12/04/a104156147.md#1" target=_blank><img width="330" height="30" src="https://img.shields.io/badge/习近平给金正恩“三不变” 被讽：独裁者续命交>-009fcc?logoWidth=1" title="习近平给金正恩＂三不变＂　被讽：独裁者续>>" alt="习近平给金正恩＂三不变＂　被讽：独裁者续>>"></a></p>
 <p><a href="https://github.com/1992513/ntdtv/blob/master/gb/2026/12/04/a104156111.md#1" target=_blank><img width="330" height="30" src="https://img.shields.io/badge/美20名大将催军费 4名叙利亚海军司令突亡 >-009fcc?logoWidth=1" title="美２０名大将催军费　４名叙利亚海军司令突>>" alt="美２０名大将催军费　４名叙利亚海军司令突>>"></a></p>
 <p><a href="https://github.com/1992513/ntdtv/blob/master/gb/2026/12/04/a104156094.md#1" target=_blank><img width="330" height="30" src="https://img.shields.io/badge/中国58岁知名主持人猝逝原因曝光 生前暴瘦 >-009fcc?logoWidth=1" title="中国５８岁知名主持人猝逝原因曝光　生前暴>>" alt="中国５８岁知名主持人猝逝原因曝光　生前暴>>"></a></p>
+<p><a href="https://github.com/1992513/ntdtv/blob/master/gb/2026/12/04/a104156403.md#1" target=_blank><img width="330" height="30" src="https://img.shields.io/badge/涉包庇芯片走私中共 卢特尼克遭国会两党追查 >-009fcc?logoWidth=1" title="涉包庇芯片走私中共　卢特尼克遭国会两党追>>" alt="涉包庇芯片走私中共　卢特尼克遭国会两党追>>"></a></p>
+<p><a href="https://github.com/1992513/ntdtv/blob/master/gb/2026/12/04/a104156404.md#1" target=_blank><img width="330" height="30" src="https://img.shields.io/badge/黄仁勋听证引爆国安争议 国会追查再升级   >-009fcc?logoWidth=1" title="黄仁勋听证引爆国安争议　国会追查再升级　>>" alt="黄仁勋听证引爆国安争议　国会追查再升级　>>"></a></p>
+<p><a href="https://github.com/1992513/ntdtv/blob/master/gb/2026/12/04/a104156396.md#1" target=_blank><img width="330" height="30" src="https://img.shields.io/badge/蔡天凤碎尸案宣判 前夫一家三人判终身监禁  >-009fcc?logoWidth=1" title="蔡天凤碎尸案宣判　前夫一家三人判终身监禁>>" alt="蔡天凤碎尸案宣判　前夫一家三人判终身监禁>>"></a></p>
 <p><a href="https://github.com/1992513/ntdtv/blob/master/gb/2026/12/04/a104156304.md#1" target=_blank><img width="330" height="30" src="https://img.shields.io/badge/美军开火！摧毁伊朗布雷艇 北约边境异动   >-009fcc?logoWidth=1" title="美军开火！摧毁伊朗布雷艇　北约边境异动　>>" alt="美军开火！摧毁伊朗布雷艇　北约边境异动　>>"></a></p>
 <p><a href="https://github.com/1992513/ntdtv/blob/master/gb/2026/12/04/a104156410.md#1" target=_blank><img width="330" height="30" src="https://img.shields.io/badge/普林斯顿博士生谢翌遭ICE拘留 法官下令释放>-009fcc?logoWidth=1" title="普林斯顿博士生谢翌遭ＩＣＥ拘留　法官下令>>" alt="普林斯顿博士生谢翌遭ＩＣＥ拘留　法官下令>>"></a></p>
-<p><a href="https://github.com/1992513/ntdtv/blob/master/gb/2026/12/04/a104156397.md#1" target=_blank><img width="330" height="30" src="https://img.shields.io/badge/沃尔玛推出圣诞套餐篮 10人份食材仅35美元>-009fcc?logoWidth=1" title="沃尔玛推出圣诞套餐篮　１０人份食材仅３５>>" alt="沃尔玛推出圣诞套餐篮　１０人份食材仅３５>>"></a></p>
-<p><a href="https://github.com/1992513/ntdtv/blob/master/gb/2026/12/04/a104156395.md#1" target=_blank><img width="330" height="30" src="https://img.shields.io/badge/福特结束德国百年生产 加国警惕中国车冲击  >-009fcc?logoWidth=1" title="福特结束德国百年生产　加国警惕中国车冲击>>" alt="福特结束德国百年生产　加国警惕中国车冲击>>"></a></p>
-<p><a href="https://github.com/1992513/ntdtv/blob/master/gb/2026/12/04/a104156373.md#1" target=_blank><img width="330" height="30" src="https://img.shields.io/badge/中共战备粮亏空 武器被调包 习不知实情   >-009fcc?logoWidth=1" title="中共战备粮亏空　武器被调包　习不知实情　>>" alt="中共战备粮亏空　武器被调包　习不知实情　>>"></a></p>
 <details><summary>更多....&nbsp;&nbsp; :arrow_double_down: <br></summary>
 <p><a href="https://github.com/1992513/djy/blob/master/gb/26/12/3/n14899952.md#1" target=_blank><img width="330" height="30" src="https://img.shields.io/badge/中共武器装备调包 习长期受蒙蔽       >-009fcc?logoWidth=1" title="中共武器装备调包　习长期受蒙蔽　　　　　>>" alt="中共武器装备调包　习长期受蒙蔽　　　　　>>"></a></p>
 <p><a href="https://github.com/1992513/djy/blob/master/gb/26/12/4/n14901271.md#1" target=_blank><img width="330" height="30" src="https://img.shields.io/badge/李燕铭：上海高官葬礼异常 江家族高危信号？ >-009fcc?logoWidth=1" title="李燕铭：上海高官葬礼异常　江家族高危信号>>" alt="李燕铭：上海高官葬礼异常　江家族高危信号>>"></a></p>
@@ -42,22 +42,23 @@
 <p><a href="https://github.com/1992513/djy/blob/master/gb/26/12/4/n14900967.md#1" target=_blank><img width="330" height="30" src="https://img.shields.io/badge/民营企业家薛健上书：吁改革及自由市场经济  >-009fcc?logoWidth=1" title="民营企业家薛健上书：吁改革及自由市场经济>>" alt="民营企业家薛健上书：吁改革及自由市场经济>>"></a></p>
 <p><a href="https://github.com/1992513/djy/blob/master/gb/26/12/3/n14900593.md#1" target=_blank><img width="330" height="30" src="https://img.shields.io/badge/李燕铭：上海帮4高官落马 剑指“铁帽子王”？>-009fcc?logoWidth=1" title="李燕铭：上海帮４高官落马　剑指＂铁帽子王>>" alt="李燕铭：上海帮４高官落马　剑指＂铁帽子王>>"></a></p>
 <p><a href="https://github.com/1992513/djy/blob/master/gb/26/12/3/n14899990.md#1" target=_blank><img width="330" height="30" src="https://img.shields.io/badge/传沈晓明涉工程腐败 海南自贸港问题引关注  >-009fcc?logoWidth=1" title="传沈晓明涉工程腐败　海南自贸港问题引关注>>" alt="传沈晓明涉工程腐败　海南自贸港问题引关注>>"></a></p>
+<p><a href="https://github.com/1992513/djy/blob/master/gb/26/12/4/n14901281.md#1" target=_blank><img width="330" height="30" src="https://img.shields.io/badge/片酬跌至13年前 资深演员王大卫自曝可怜日薪>-009fcc?logoWidth=1" title="片酬跌至１３年前　资深演员王大卫自曝可怜>>" alt="片酬跌至１３年前　资深演员王大卫自曝可怜>>"></a></p>
+<p><a href="https://github.com/1992513/djy/blob/master/gb/26/12/5/n14901334.md#1" target=_blank><img width="330" height="30" src="https://img.shields.io/badge/LAX捷运工程延宕 机场与承包商达协议   >-009fcc?logoWidth=1" title="ＬＡＸ捷运工程延宕　机场与承包商达协议　>>" alt="ＬＡＸ捷运工程延宕　机场与承包商达协议　>>"></a></p>
+<p><a href="https://github.com/1992513/djy/blob/master/gb/26/12/4/n14901327.md#1" target=_blank><img width="330" height="30" src="https://img.shields.io/badge/继出售北京工厂 日本资生堂再关闭上海工厂  >-009fcc?logoWidth=1" title="继出售北京工厂　日本资生堂再关闭上海工厂>>" alt="继出售北京工厂　日本资生堂再关闭上海工厂>>"></a></p>
 <p><a href="https://github.com/1992513/djy/blob/master/gb/26/12/4/n14901321.md#1" target=_blank><img width="330" height="30" src="https://img.shields.io/badge/陈赫创办的明星火锅店成老赖 大陆网友热议  >-009fcc?logoWidth=1" title="陈赫创办的明星火锅店成老赖　大陆网友热议>>" alt="陈赫创办的明星火锅店成老赖　大陆网友热议>>"></a></p>
 <p><a href="https://github.com/1992513/djy/blob/master/gb/26/12/4/n14901284.md#1" target=_blank><img width="330" height="30" src="https://img.shields.io/badge/美F--16战机伊朗附近坠毁 无人艇救回飞行员>-009fcc?logoWidth=1" title="美Ｆ－１６战机伊朗附近坠毁　无人艇救回飞>>" alt="美Ｆ－１６战机伊朗附近坠毁　无人艇救回飞>>"></a></p>
 <p><a href="https://github.com/1992513/djy/blob/master/gb/26/12/4/n14900992.md#1" target=_blank><img width="330" height="30" src="https://img.shields.io/badge/如何识别并释放恐惧 以促进身心康复     >-009fcc?logoWidth=1" title="如何识别并释放恐惧　以促进身心康复　　　>>" alt="如何识别并释放恐惧　以促进身心康复　　　>>"></a></p>
-<p><a href="https://github.com/1992513/djy/blob/master/gb/26/12/4/n14901333.md#1" target=_blank><img width="330" height="30" src="https://img.shields.io/badge/纽约华人厨师遭围殴身亡 17岁少年将被控谋杀>-009fcc?logoWidth=1" title="纽约华人厨师遭围殴身亡　１７岁少年将被控>>" alt="纽约华人厨师遭围殴身亡　１７岁少年将被控>>"></a></p>
-<p><a href="https://github.com/1992513/djy/blob/master/gb/26/12/4/n14901304.md#1" target=_blank><img width="330" height="30" src="https://img.shields.io/badge/韩国前总统尹锡悦二审被判刑23年      >-009fcc?logoWidth=1" title="韩国前总统尹锡悦二审被判刑２３年　　　　>>" alt="韩国前总统尹锡悦二审被判刑２３年　　　　>>"></a></p>
-<p><a href="https://github.com/1992513/djy/blob/master/gb/26/12/4/n14901066.md#1" target=_blank><img width="330" height="30" src="https://img.shields.io/badge/调查：中国服务业经营信心降至4个月来最低  >-009fcc?logoWidth=1" title="调查：中国服务业经营信心降至４个月来最低>>" alt="调查：中国服务业经营信心降至４个月来最低>>"></a></p>
 <details><summary>更多....&nbsp;&nbsp; :arrow_double_down: <br></summary>
-<p><a href="https://github.com/1992513/ntdtv/blob/master/gb/2026/12/04/a104156243.md#1" target=_blank><img width="330" height="30" src="https://img.shields.io/badge/杭州男开车撞交警 传杀人后乱撞4死1伤（视频>-009fcc?logoWidth=1" title="杭州男开车撞交警　传杀人后乱撞４死１伤（>>" alt="杭州男开车撞交警　传杀人后乱撞４死１伤（>>"></a></p>
-<p><a href="https://github.com/1992513/ntdtv/blob/master/gb/2026/12/04/a104156234.md#1" target=_blank><img width="330" height="30" src="https://img.shields.io/badge/比亚迪发布“灵车”海报 网嘲：太贴切了   >-009fcc?logoWidth=1" title="比亚迪发布＂灵车＂海报　网嘲：太贴切了　>>" alt="比亚迪发布＂灵车＂海报　网嘲：太贴切了　>>"></a></p>
-<p><a href="https://github.com/1992513/ntdtv/blob/master/gb/2026/12/04/a104156166.md#1" target=_blank><img width="330" height="30" src="https://img.shields.io/badge/中戏毕业日薪仅600？男演员曝演艺圈残酷现况>-009fcc?logoWidth=1" title="中戏毕业日薪仅６００？男演员曝演艺圈残酷>>" alt="中戏毕业日薪仅６００？男演员曝演艺圈残酷>>"></a></p>
+<p><a href="https://github.com/1992513/ntdtv/blob/master/gb/2026/12/04/a104156367.md#1" target=_blank><img width="330" height="30" src="https://img.shields.io/badge/邯郸多地发文禁“非法抱养”网评：不就是人口买>-009fcc?logoWidth=1" title="邯郸多地发文禁＂非法抱养＂网评：不就是人>>" alt="邯郸多地发文禁＂非法抱养＂网评：不就是人>>"></a></p>
+<p><a href="https://github.com/1992513/ntdtv/blob/master/gb/2026/12/04/a104156276.md#1" target=_blank><img width="330" height="30" src="https://img.shields.io/badge/获释前再遭扣罪10年 黄之锋被重判提刑期上诉>-009fcc?logoWidth=1" title="获释前再遭扣罪１０年　黄之锋被重判提刑期>>" alt="获释前再遭扣罪１０年　黄之锋被重判提刑期>>"></a></p>
 <p><a href="https://github.com/1992513/ntdtv/blob/master/gb/2026/12/04/a104156326.md#1" target=_blank><img width="330" height="30" src="https://img.shields.io/badge/浙江台州豪车突然加速 撞飞多名行人（视频） >-009fcc?logoWidth=1" title="浙江台州豪车突然加速　撞飞多名行人（视频>>" alt="浙江台州豪车突然加速　撞飞多名行人（视频>>"></a></p>
-<p><a href="https://github.com/1992513/djy/blob/master/gb/26/12/4/n14900694.md#1" target=_blank><img width="330" height="30" src="https://img.shields.io/badge/前中铁官员逃美曝央企腐败 员工薪水腰斩   >-009fcc?logoWidth=1" title="前中铁官员逃美曝央企腐败　员工薪水腰斩　>>" alt="前中铁官员逃美曝央企腐败　员工薪水腰斩　>>"></a></p>
 <p><a href="https://github.com/1992513/ntdtv/blob/master/gb/2026/12/04/a104156325.md#1" target=_blank><img width="330" height="30" src="https://img.shields.io/badge/小飞机惊现哈瓦那上空撒传单 呼吁古巴自由（视>-009fcc?logoWidth=1" title="小飞机惊现哈瓦那上空撒传单　呼吁古巴自由>>" alt="小飞机惊现哈瓦那上空撒传单　呼吁古巴自由>>"></a></p>
-<p><a href="https://github.com/1992513/ntdtv/blob/master/gb/2026/12/04/a104156230.md#1" target=_blank><img width="330" height="30" src="https://img.shields.io/badge/听证会炸锅！黄仁勋再临风暴 关键细节流出  >-009fcc?logoWidth=1" title="听证会炸锅！黄仁勋再临风暴　关键细节流出>>" alt="听证会炸锅！黄仁勋再临风暴　关键细节流出>>"></a></p>
+<p><a href="https://github.com/1992513/djy/blob/master/gb/26/12/4/n14900694.md#1" target=_blank><img width="330" height="30" src="https://img.shields.io/badge/前中铁官员逃美曝央企腐败 员工薪水腰斩   >-009fcc?logoWidth=1" title="前中铁官员逃美曝央企腐败　员工薪水腰斩　>>" alt="前中铁官员逃美曝央企腐败　员工薪水腰斩　>>"></a></p>
+<p><a href="https://github.com/1992513/ntdtv/blob/master/gb/2026/12/04/a104156205.md#1" target=_blank><img width="330" height="30" src="https://img.shields.io/badge/俄出大事 第一核武中心起火 已致5名人员丧命>-009fcc?logoWidth=1" title="俄出大事　第一核武中心起火　已致５名人员>>" alt="俄出大事　第一核武中心起火　已致５名人员>>"></a></p>
 <p><a href="https://github.com/1992513/djy/blob/master/gb/26/12/4/n14901249.md#1" target=_blank><img width="330" height="30" src="https://img.shields.io/badge/纽约检方：地铁遇袭的42岁华裔厨师离世   >-009fcc?logoWidth=1" title="纽约检方：地铁遇袭的４２岁华裔厨师离世　>>" alt="纽约检方：地铁遇袭的４２岁华裔厨师离世　>>"></a></p>
 <p><a href="https://github.com/1992513/djy/blob/master/gb/26/12/3/n14900527.md#1" target=_blank><img width="330" height="30" src="https://img.shields.io/badge/“感恩干净会员”首场 李沐阳：变局中需清醒 >-009fcc?logoWidth=1" title="＂感恩干净会员＂首场　李沐阳：变局中需清>>" alt="＂感恩干净会员＂首场　李沐阳：变局中需清>>"></a></p>
+<p><a href="https://github.com/1992513/ntdtv/blob/master/gb/2026/12/04/a104156243.md#1" target=_blank><img width="330" height="30" src="https://img.shields.io/badge/杭州男开车撞交警 传杀人后乱撞4死1伤（视频>-009fcc?logoWidth=1" title="杭州男开车撞交警　传杀人后乱撞４死１伤（>>" alt="杭州男开车撞交警　传杀人后乱撞４死１伤（>>"></a></p>
+<p><a href="https://github.com/1992513/ntdtv/blob/master/gb/2026/12/04/a104156234.md#1" target=_blank><img width="330" height="30" src="https://img.shields.io/badge/比亚迪发布“灵车”海报 网嘲：太贴切了   >-009fcc?logoWidth=1" title="比亚迪发布＂灵车＂海报　网嘲：太贴切了　>>" alt="比亚迪发布＂灵车＂海报　网嘲：太贴切了　>>"></a></p>
 <details><summary>更多....&nbsp;&nbsp; :arrow_double_down: <br></summary>
 
 
@@ -275,7 +276,7 @@
 <img src="https://raw.githubusercontent.com/1992513/www/master/t/lh600.jpg"><br>
 
 <h1><strong>其它的真相媒体</strong></h1>
-<details><summary><a target="_blank" href="http://d1iekwpl1ap16y.cloudfront.net/EaXDqIhW?spnvt">动态网</a>&nbsp;&nbsp;&nbsp;&nbsp;<a target="_blank" href="http://d1iekwpl1ap16y.cloudfront.net/GnoF?rxuga">明慧网</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_double_down: </p></summary>
+<details><summary><a target="_blank" href="http://dlj192tx2hcjt.cloudfront.net/EaXDqIhW?dwodr">动态网</a>&nbsp;&nbsp;&nbsp;&nbsp;<a target="_blank" href="http://dlj192tx2hcjt.cloudfront.net/GnoF?sweoq">明慧网</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_double_down: </p></summary>
 
 </details>
 
@@ -295,22 +296,22 @@
 
 <img src="https://raw.githubusercontent.com/1992513/www/master/t/lh600.jpg"><br>
 <h1><p><strong>真相视频</strong></p></h1>
-<a href="https://gitlab.com/asdfghjk12/zfzx/-/raw/main/Falsefire.mp4?stvyg" target="_blank"><img src="https://raw.githubusercontent.com/1992513/vd/master/t/210b/wf595.jpg"></a>
-<p><details><summary><a href="https://gitlab.com/asdfghjk12/zfzx/-/raw/main/Falsefire.mp4?xptyg" target="_blank">短视频 : 伪火骗局--看中共如何造假</a>  :arrow_double_down: </summary></p>
-<img src="https://quickchart.io/qr?text=https://gitlab.com/asdfghjk12/zfzx/-/raw/main/Falsefire.mp4?rgsxs&size=256" title="分享本平台"></img><br>
+<a href="https://gitlab.com/asdfghjk12/zfzx/-/raw/main/Falsefire.mp4?nzxjl" target="_blank"><img src="https://raw.githubusercontent.com/1992513/vd/master/t/210b/wf595.jpg"></a>
+<p><details><summary><a href="https://gitlab.com/asdfghjk12/zfzx/-/raw/main/Falsefire.mp4?rfkhk" target="_blank">短视频 : 伪火骗局--看中共如何造假</a>  :arrow_double_down: </summary></p>
+<img src="https://quickchart.io/qr?text=https://gitlab.com/asdfghjk12/zfzx/-/raw/main/Falsefire.mp4?dinux&size=256" title="分享本平台"></img><br>
 伪火视频二维码
 </details>
 <br>
-<p><a href="https://gitlab.com/whcrps461/vdjoseph_720/-/raw/master/public/joseph_720.mp4?exqge" target="_blank"><img width="590" height="60" src="https://img.shields.io/badge/音乐人双肺75％坏死 念九字真言一周康复-4a154b?logo=youtube" title="音乐人双肺75%坏死 念九字真言一周康复　　　　　　　　　" alt="音乐人双肺75%坏死 念九字真言一周康复　　　　　　　　　"></a></p>
-<p><a href="https://gitlab.com/whcrps461/vdmao1280x720/-/raw/master/public/mao1280x720.mp4?xqlke" target="_blank"><img width="590" height="60" src="https://img.shields.io/badge/肝硬化患者毛凤英的人生悲喜-4a154b?logo=youtube" title="肝硬化患者毛凤英的人生悲喜　　　　　　　　　" alt="肝硬化患者毛凤英的人生悲喜　　　　　　　　　"></a></p>
-<p><a href="https://gitlab.com/zang.qian.dia.jiu418179/vdfalse-fire/-/raw/master/public/false-fire.mp4?ixljh" target="_blank"><img width="590" height="60" src="https://img.shields.io/badge/自焚案”报导源自政法委-4a154b?logo=youtube" title="自焚案”报导源自政法委　　　　　　　　　" alt="自焚案”报导源自政法委　　　　　　　　　"></a></p>
-<p><a href="https://gitlab.com/zang.qian.dia.jiu418179/vdst5-29/-/raw/master/public/st5-29.mp4?ozsqy" target="_blank"><img width="590" height="60" src="https://img.shields.io/badge/你见过会说话的石头吗？-4a154b?logo=youtube" title="你见过会说话的石头吗　　　　　　　　　" alt="你见过会说话的石头吗　　　　　　　　　"></a></p>
-<p><a href="https://gitlab.com/zhe9731102/fy/-/raw/main/public/uyG_ctJ.mp4?dyjxf" target="_blank"><img width="590" height="60" src="https://img.shields.io/badge/风雨天地行 第一集：荡浊-4a154b?logo=youtube" title="风雨天地行 第一集：荡浊　　　　　　　　　　　　　　　　　　　　　　　　　 alt="风雨天地行 第一集：荡浊　　　　　　　　　　　　　　　　　　　　　　　　　"></a></p>
-<p><a href="https://gitlab.com/zhe9731102/fy/-/raw/main/public/UBC_YZR.mp4?oqdud" target="_blank"><img width="590" height="60" src="https://img.shields.io/badge/风雨天地行 第二集：清音-4a154b?logo=youtube" title="风雨天地行 第二集：清音　　　　　　　　　　　　　　　　　　　　　　　　　 alt="风雨天地行 第二集：清音　　　　　　　　　　　　　　　　　　　　　　　　　"></a></p>
-<p><a href="https://gitlab.com/zhe9731102/fy/-/raw/main/public/hIp_gjl.mp4?rzjim" target="_blank"><img width="590" height="60" src="https://img.shields.io/badge/风雨天地行 第三集：风雨-4a154b?logo=youtube" title="风雨天地行 第三集：风雨　　　　　　　　　　　　　　　　　　　　　　　　　 alt="风雨天地行 第三集：风雨　　　　　　　　　　　　　　　　　　　　　　　　　"></a></p>
-<p><a href="https://gitlab.com/zhe9731102/fy/-/raw/main/public/s2Y_LSx.mp4?soodx" target="_blank"><img width="590" height="60" src="https://img.shields.io/badge/风雨天地行 第四集：历劫-4a154b?logo=youtube" title="风雨天地行 第四集：历劫　　　　　　　　　　　　　　　　　　　　　　　　　 alt="风雨天地行 第四集：历劫　　　　　　　　　　　　　　　　　　　　　　　　　"></a></p>
-<p><a href="https://gitlab.com/zhe9731102/fy/-/raw/main/public/EiF_QbP.mp4?ntule" target="_blank"><img width="590" height="60" src="https://img.shields.io/badge/风雨天地行 第五集：同心-4a154b?logo=youtube" title="风雨天地行 第五集：同心　　　　　　　　　　　　　　　　　　　　　　　　　 alt="风雨天地行 第五集：同心　　　　　　　　　　　　　　　　　　　　　　　　　"></a></p>
-<p><a href="https://gitlab.com/zhe9731102/fy/-/raw/main/public/KVv_Dwr.mp4?fzyuu" target="_blank"><img width="590" height="60" src="https://img.shields.io/badge/风雨天地行 第六集：审判-4a154b?logo=youtube" title="风雨天地行 第六集：审判　　　　　　　　　　　　　　　　　　　　　　　　　 alt="风雨天地行 第六集：审判　　　　　　　　　　　　　　　　　　　　　　　　　"></a></p>
+<p><a href="https://gitlab.com/whcrps461/vdjoseph_720/-/raw/master/public/joseph_720.mp4?irjxh" target="_blank"><img width="590" height="60" src="https://img.shields.io/badge/音乐人双肺75％坏死 念九字真言一周康复-4a154b?logo=youtube" title="音乐人双肺75%坏死 念九字真言一周康复　　　　　　　　　" alt="音乐人双肺75%坏死 念九字真言一周康复　　　　　　　　　"></a></p>
+<p><a href="https://gitlab.com/whcrps461/vdmao1280x720/-/raw/master/public/mao1280x720.mp4?imkau" target="_blank"><img width="590" height="60" src="https://img.shields.io/badge/肝硬化患者毛凤英的人生悲喜-4a154b?logo=youtube" title="肝硬化患者毛凤英的人生悲喜　　　　　　　　　" alt="肝硬化患者毛凤英的人生悲喜　　　　　　　　　"></a></p>
+<p><a href="https://gitlab.com/zang.qian.dia.jiu418179/vdfalse-fire/-/raw/master/public/false-fire.mp4?gidau" target="_blank"><img width="590" height="60" src="https://img.shields.io/badge/自焚案”报导源自政法委-4a154b?logo=youtube" title="自焚案”报导源自政法委　　　　　　　　　" alt="自焚案”报导源自政法委　　　　　　　　　"></a></p>
+<p><a href="https://gitlab.com/zang.qian.dia.jiu418179/vdst5-29/-/raw/master/public/st5-29.mp4?ezidu" target="_blank"><img width="590" height="60" src="https://img.shields.io/badge/你见过会说话的石头吗？-4a154b?logo=youtube" title="你见过会说话的石头吗　　　　　　　　　" alt="你见过会说话的石头吗　　　　　　　　　"></a></p>
+<p><a href="https://gitlab.com/zhe9731102/fy/-/raw/main/public/uyG_ctJ.mp4?dschz" target="_blank"><img width="590" height="60" src="https://img.shields.io/badge/风雨天地行 第一集：荡浊-4a154b?logo=youtube" title="风雨天地行 第一集：荡浊　　　　　　　　　　　　　　　　　　　　　　　　　 alt="风雨天地行 第一集：荡浊　　　　　　　　　　　　　　　　　　　　　　　　　"></a></p>
+<p><a href="https://gitlab.com/zhe9731102/fy/-/raw/main/public/UBC_YZR.mp4?gdsks" target="_blank"><img width="590" height="60" src="https://img.shields.io/badge/风雨天地行 第二集：清音-4a154b?logo=youtube" title="风雨天地行 第二集：清音　　　　　　　　　　　　　　　　　　　　　　　　　 alt="风雨天地行 第二集：清音　　　　　　　　　　　　　　　　　　　　　　　　　"></a></p>
+<p><a href="https://gitlab.com/zhe9731102/fy/-/raw/main/public/hIp_gjl.mp4?zscqk" target="_blank"><img width="590" height="60" src="https://img.shields.io/badge/风雨天地行 第三集：风雨-4a154b?logo=youtube" title="风雨天地行 第三集：风雨　　　　　　　　　　　　　　　　　　　　　　　　　 alt="风雨天地行 第三集：风雨　　　　　　　　　　　　　　　　　　　　　　　　　"></a></p>
+<p><a href="https://gitlab.com/zhe9731102/fy/-/raw/main/public/s2Y_LSx.mp4?qrmmb" target="_blank"><img width="590" height="60" src="https://img.shields.io/badge/风雨天地行 第四集：历劫-4a154b?logo=youtube" title="风雨天地行 第四集：历劫　　　　　　　　　　　　　　　　　　　　　　　　　 alt="风雨天地行 第四集：历劫　　　　　　　　　　　　　　　　　　　　　　　　　"></a></p>
+<p><a href="https://gitlab.com/zhe9731102/fy/-/raw/main/public/EiF_QbP.mp4?zduvt" target="_blank"><img width="590" height="60" src="https://img.shields.io/badge/风雨天地行 第五集：同心-4a154b?logo=youtube" title="风雨天地行 第五集：同心　　　　　　　　　　　　　　　　　　　　　　　　　 alt="风雨天地行 第五集：同心　　　　　　　　　　　　　　　　　　　　　　　　　"></a></p>
+<p><a href="https://gitlab.com/zhe9731102/fy/-/raw/main/public/KVv_Dwr.mp4?evioi" target="_blank"><img width="590" height="60" src="https://img.shields.io/badge/风雨天地行 第六集：审判-4a154b?logo=youtube" title="风雨天地行 第六集：审判　　　　　　　　　　　　　　　　　　　　　　　　　 alt="风雨天地行 第六集：审判　　　　　　　　　　　　　　　　　　　　　　　　　"></a></p>
 
 
 <img src="https://raw.githubusercontent.com/1992513/www/master/t/lh600.jpg"><br>
@@ -322,12 +323,12 @@
 <p><strong>&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;二十多年的腥风血雨，二十多年的凌辱折磨，岁月飞逝，历史见证，迫害善良原本就是违背道义不得民心的...</p>
 <p>&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;1999年中共因法轮功修炼人数超过党员而疯狂镇压，不惜制造一个个谎言，导演天安门自焚案栽赃法轮功，对坚持信仰的学员绑架抄家，用尽酷刑，导致数以百万计的家破人亡、妻离子散！然而中共高估了自己的造假宣传。各国政府纷纷谴责中共暴行，高度肯定法轮功提升道德、净化心灵、强身健体的卓越成效。在国内，声援法轮功的事件此起彼伏。成千上万人为被非法抓捕的学员请愿，演绎了不畏强权反迫害的一幕又一幕。</p>
 <p>&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;二十多年过去了。如今法轮功“真善忍”普世价值观，超越民族文化，洪传世界一百多个国家，仅台湾就有八十万人修炼，其主要著作被译成四十多种文字，举世赞誉！而中共江泽民却因罪恶迫害，在国内被二十多万人实名起诉，在海外被数百万人联署举报。在这场对善良打压中，中共把法制、道德伦理都推向崩溃边缘。民心丧尽、天怒人怨!人们终于觉醒：要结束这近百年民族浩劫，重建社会道德，唤醒国人良知，全民退出中共是拯救中华民族的唯一出路。
-<p>&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;中共活摘法轮功学员器官贩卖的事实曝光后震惊世界。大纪元社论《九评共产党》以无可辩驳的事实揭示中共这“西来幽灵”的真面目：它孳生无数腐败，毁坏中华文明，毁灭国人道德，在一场场政治运动中吞噬数千万同胞生命，是真实的魔鬼组织，必遭天惩!中国人从小加入少先队时就在血旗下宣誓要把生命献给它。在此“天灭中共”之时，退党解除毒誓，不与恶魔为伍，既是道德良知的选择，也是自我保平安的天意安排。如今超过4亿人三退。全民<a href="http://d1iekwpl1ap16y.cloudfront.net/UmhjM" rel="nofollow">退出中共</a>，解除自己身上的耻辱授记，永远结束共产党对中国人的迫害，自利利他，是所有善良人们的愿望！</strong></p>
+<p>&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;中共活摘法轮功学员器官贩卖的事实曝光后震惊世界。大纪元社论《九评共产党》以无可辩驳的事实揭示中共这“西来幽灵”的真面目：它孳生无数腐败，毁坏中华文明，毁灭国人道德，在一场场政治运动中吞噬数千万同胞生命，是真实的魔鬼组织，必遭天惩!中国人从小加入少先队时就在血旗下宣誓要把生命献给它。在此“天灭中共”之时，退党解除毒誓，不与恶魔为伍，既是道德良知的选择，也是自我保平安的天意安排。如今超过4亿人三退。全民<a href="http://dlj192tx2hcjt.cloudfront.net/UmhjM" rel="nofollow">退出中共</a>，解除自己身上的耻辱授记，永远结束共产党对中国人的迫害，自利利他，是所有善良人们的愿望！</strong></p>
 </details>
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/1992513/www/master/t/01.jpg">
-<h1><strong><a href="http://d1iekwpl1ap16y.cloudfront.net/UmhjM" rel="nofollow">退出中共，远离罪恶，大瘟疫前的自救！点击这里</a></strong></h1><br>
+<h1><strong><a href="http://dlj192tx2hcjt.cloudfront.net/UmhjM" rel="nofollow">退出中共，远离罪恶，大瘟疫前的自救！点击这里</a></strong></h1><br>
 <br>
 <a name="9" id="9" target="_blank"></a> <span id="9"></span>
 <img src="https://raw.githubusercontent.com/1992513/www/master/t/03.jpg"><br>
@@ -387,17 +388,17 @@
 <p>&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;历史辗转到今日，以谎言和暴力得逞的中共窃权后，中华民族生存根基被摧毁得千疮百孔：五千年传承的道德标准被歪曲异化；信仰出现危机，造成中国贪官遍地，物欲横流，黑社会无孔不入。坑蒙拐骗无处不在、假冒伪劣产品泛滥成灾。历尽沧海桑田才得以形成的不可再生的自然资源被糟蹋污染。如此而往，无需多日，子孙后代将无处寻觅一方净土，一掬净水，一口纯净的空气。</p>
 <p>&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;于中共无所不在的欺骗洗脑与暴力胁迫下，有多少人放弃了诚实宽厚、仁爱谦和的道德底线，变得见风使舵、落井下石，甚至为一己之私而无恶不作。</p>
 <p>&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;稍微盘点中共的罪恶，让人感到心情无比的沉重。了解了中共，才明白什么叫做罪恶滔天，罄竹难书。</p>
-<p>&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;历史上无数曾不可一世的帝国随着道德堕落和物质荒淫而归于尘土，中共正踏在这一车辙中，但是它对华夏子民暴力洗脑，灌输了它的党文化，捆绑整个民族，拖向万劫不复的深渊。怎样彻底的把华夏从生死一线之危机中解救出来？请你加入到这场轰轰烈烈的民族自救运动中来-----<a href="http://d1iekwpl1ap16y.cloudfront.net/UmhjM" rel="nofollow">声明退出共产党、共青团、少先队组织</a>
+<p>&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;历史上无数曾不可一世的帝国随着道德堕落和物质荒淫而归于尘土，中共正踏在这一车辙中，但是它对华夏子民暴力洗脑，灌输了它的党文化，捆绑整个民族，拖向万劫不复的深渊。怎样彻底的把华夏从生死一线之危机中解救出来？请你加入到这场轰轰烈烈的民族自救运动中来-----<a href="http://dlj192tx2hcjt.cloudfront.net/UmhjM" rel="nofollow">声明退出共产党、共青团、少先队组织</a>
 </strong></p>
 <hr>
 <div align="center">
 <p><strong><a href="https://github.com/1992513/djy/blob/master/gb/about-djy.md#1">大纪元时报投稿</a>&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;<a href="https://github.com/1992513/ntdtv/blob/master/gb/contribute.md#1">新唐人电视投稿</a></strong></p>
-手机上长按并复制下列网址或二维码分享本平台：</h4>https://github.com/1992513/www/blob/master/README.md?s#1<br>
-<br><img align="middle" src="https://raw.githubusercontent.com/1992513/www/master/t/fg200.gif?c" title="分享本平台"></img>&nbsp;&#160;&nbsp;&#160;<img align="middle" src="https://quickchart.io/qr?text=https://tinyurl.com/jjjyy&size=240" title="分享本平台"></img>&nbsp;&#160;<img align="middle" src="https://quickchart.io/qr?text=https://github.com/1992513/www/blob/master/README.md?h%231&size=240" title="分享本平台"></img>
+手机上长按并复制下列网址或二维码分享本平台：</h4>https://github.com/1992513/www/blob/master/README.md?i#1<br>
+<br><img align="middle" src="https://raw.githubusercontent.com/1992513/www/master/t/fg200.gif?n" title="分享本平台"></img>&nbsp;&#160;&nbsp;&#160;<img align="middle" src="https://quickchart.io/qr?text=https://tinyurl.com/jqqqq&size=240" title="分享本平台"></img>&nbsp;&#160;<img align="middle" src="https://quickchart.io/qr?text=https://github.com/1992513/www/blob/master/README.md?t%231&size=240" title="分享本平台"></img>
 <br>
-<a href="https://tinyurl.com/iiiid">tinyurl.com/iiiid</a>&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;<a href="https://tinyurl.com/ggigg">tinyurl.com/ggigg</a>
-&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;<a href="https://tinyurl.com/iqqqq">tinyurl.com/iqqqq</a>
+<a href="https://tinyurl.com/ggjgg">tinyurl.com/ggjgg</a>&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;<a href="https://tinyurl.com/iijjj">tinyurl.com/iijjj</a>
+&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;<a href="https://tinyurl.com/jj7jj">tinyurl.com/jj7jj</a>
 <br>
 <br>
-<h3><a href="https://1992513.github.io/vd/qr/qr2/#https://github.com/1992513/www/blob/master/README.md?w#1" target="_blank">二维码美化</a>&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;<a href="https://1992513.github.io/vd/qr/qr1/?qrs=%5B%22https://github.com/1992513/www/blob/master/README.md%3Fp%231%22%2C%22https://github.com/1992513/www/blob/master/README.md%3Fm%231%22%2C%22https://github.com/1992513/www/blob/master/README.md%3Fv%231%22%2C%22https://github.com/1992513/www/blob/master/README.md%3Fe%231%22%5D" target="_blank">一次制作多个二维码</a>&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;<a href="https://1992513.github.io/vd/qr/qr3/qr3/" target="_blank">二维码识别</a>
+<h3><a href="https://1992513.github.io/vd/qr/qr2/#https://github.com/1992513/www/blob/master/README.md?r#1" target="_blank">二维码美化</a>&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;<a href="https://1992513.github.io/vd/qr/qr1/?qrs=%5B%22https://github.com/1992513/www/blob/master/README.md%3Fj%231%22%2C%22https://github.com/1992513/www/blob/master/README.md%3Fo%231%22%2C%22https://github.com/1992513/www/blob/master/README.md%3Fi%231%22%2C%22https://github.com/1992513/www/blob/master/README.md%3Fn%231%22%5D" target="_blank">一次制作多个二维码</a>&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;&nbsp;&#160;<a href="https://1992513.github.io/vd/qr/qr3/qr3/" target="_blank">二维码识别</a>
 </div>
